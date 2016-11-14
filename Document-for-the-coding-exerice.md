@@ -1,4 +1,4 @@
-# coding exercise for Starfleet mine clearing exercise evaluator
+# Starfleet mine clearing exercise evaluator
 ## Quick Summary
 Several key points:
 
