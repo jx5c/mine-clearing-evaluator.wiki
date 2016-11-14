@@ -11,7 +11,7 @@ Several key points:
 ### Tracking all mines
 Two data structures are used to track the mines. 
 * The first is a HashMap that saves the mappings from 2D location (x,y) to the mines. The keys of this HashMap are string representations of (x,y). The values of the HashMap are the mines. If the ship fires, remove the entries in the HashMap accordingly. 
-* The second is a PriorityQueue that saves all the mines. The purpose of this PriorityQueue is to store the mines that are ranked by their z-coordinates. The first element of the queue is the highest mine. Whenever the ship passes the first element of the queue, it fails. Using this PriorityQueue can reduce the performance overhead for searching the highest mine when needed. 
+* The second is a PriorityQueue that saves all the mines. The purpose of this PriorityQueue is to store the mines and rank them by their z-coordinates. The first element of the queue is the highest mine. Whenever the ship passes the first element of the queue, it fails. Using this PriorityQueue can reduce the performance overhead for searching the highest mine when needed. 
 
 ### Printing the mine field
 When printing the grid, the vessel needs to be the center of the grid and the grid should be no larger than necessary. To accomplish this, I calculate the maximum distances on x-axis and y-axis between the vessel and all mines. The two max distances are used to locate all x- and y-coordinates needed. A double Loop is used to go through all coordinates within the distances and print a mine if the coordinates exist in the HashMap. 
