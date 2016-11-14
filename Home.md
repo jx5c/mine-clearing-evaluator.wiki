@@ -1,4 +1,12 @@
 # Starfleet mine clearing exercise evaluator
+## Run the programs
+
+### Compile
+javac Evaluator.java
+### Run
+java Evaluator 'field_file' 'script_file'
+
+
 ## Quick Summary
 Several key points:
 
@@ -21,13 +29,6 @@ Total numbers of fires and moves are recorded constantly. If the script passes, 
 
 ### Horizontal speed and vertical speed
 In the specification, the vessel is moving and dropping with 1Km/s. The design of my code can be easily extended to support different rates. 
-
-## Run the programs
-
-### Compile
-javac Evaluator.java
-### Run
-java Evaluator 'field_file' 'script_file'
 
 ## Design
 Five classes are created for the exercise: 
