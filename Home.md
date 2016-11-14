@@ -22,7 +22,9 @@ There are two ways to run the evaluator:
 field_file is the name of the file that contains the field; script_file is the name of the file that contains the steps.
 
 ### Examples of runs
-See the screenshots below for two ways of running the evaluator.
+See the screenshots below for two example runs of the evaluator.
+
+![Two example runs](https://github.com/jx5c/mine-clearing-evaluator/blob/master/exampleRun.jpg)
 
 
 ## Quick Summary
