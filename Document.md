@@ -29,19 +29,19 @@ javac Evaluator.java
 ### Run
 java Evaluator 'field_file' 'script_file'
 
-
-A certain amount of comments are put in the source code
-
-
 ## Design
 Five classes are created for the exercise: 
-1. Evaluator. This class contains the main function to run the programs. 
-(1)	Evaluator. This class does the following:
-a.	
-(2) MineField. This class represents the 
-(4) Position
-(5) Vessel
-
-***
-
-***
+* Evaluator. This class contains the main function to run the programs. It contains several important functions:
+  * LoadField(String fileName). This function loads the field and mines into an instance of the class MineField. Exceptions are thrown when the file is incorrectly formatted. 
+  * LoadScript(String fileName). It loads the script files into an ArrayList of steps. 
+  * runEvaluation(). It loops through all the steps and calls the functions in MineField accordingly. The function follows the requirements of the output. 
+  * computeScore(). It computes the score for a script if it passes and ends. 
+* MineField. This class represents the mine field. As mentioned above, it has a priorityQueue and a HashMap to track all mines. It has an instance of the vessel. Some of the major functions include:
+  * fire(String instruction). It removes the corresponding mines recorded in the HashMap and PriorityQueue. 
+  * Move(String direction). It changes the coordinates of the vessel. 
+  * PrintField(). It prints the current mind field. First, it calculates the necessary ranges of the grid. And then it loops through all the mines to find the right character for each mine.  
+  * passMine(). It checks if the vessel passed a mine. It compares the z-coordinate of the vessel with the top element of the PriorityQueue. 
+* Position. This class represents the position in the cuboid. It has three attributes, x, y, and z. One important function is:
+  * mk2DPositionStr(int x, int y). It returns a string for (x,y) and the string is used as the key in the HashMap for tracking mines. 
+* Vessel. This class extends the Position class. It can be extended to support more attributes. For example, the speed of the vessel can be changed into different values. 
+* Mine. This class extends the Position class. It can be extended to support more attributes as well. 
