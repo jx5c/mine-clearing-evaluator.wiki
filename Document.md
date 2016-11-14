@@ -4,7 +4,7 @@ Several key points:
 
 ### Coordinate system
 * The coordinate system is set differently from the way described in the exercise specification. The y-coordinate increases when the ship goes north. The x-coordinate increases when the ship goes east. The coordinate system is setup in this way so that the meanings of the moves, (i.e, north, south, east, and west) are consistent with the specification. For example, move "north" will increment y-coordinate of the ship. 
-* The coordinate system is created when the field file is loaded. Every mine is setup with its x-coordinate and y-coordinate when the field file is loaded. The first character of the field file is at position (0, 0). The x-coordinate increases when more characters are read. The y-coordinate decreases when new lines are read. The example used in the exercise specification is as below. In my code, When this field file is read, the top-left corner of the grid is coordinate (0, 0, 0), the ship is at (1, -1, 0), and there are three mines at (2, -1, -1), (1, 0, -5), and (0, -2, -27). 
+* The coordinate system is created when the field file is loaded. Every mine is setup with its x-coordinate and y-coordinate when the field file is loaded. The first character of the field file is at position (0, 0). The x-coordinate increases when more characters in the same line are read. The y-coordinate decreases when new lines are read. The example used in the exercise specification is as below. In my code, When this field file is read, the top-left corner of the grid is coordinate (0, 0, 0), the ship is at (1, -1, 0), and there are three mines at (2, -1, -1), (1, 0, -5), and (0, -2, -27). 
 
 ![](https://github.com/jx5c/mine-clearing-evaluator/blob/master/example.jpg)
 
