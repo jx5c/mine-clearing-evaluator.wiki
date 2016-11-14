@@ -1,10 +1,28 @@
 # Starfleet mine clearing exercise evaluator
 ## Run the programs
 
+First, open the Windows command line or a terminal.
 ### Compile
-javac Evaluator.java
+
+Inside the source folder of /src, run
+
+`javac Evaluator.java`
+
+it will compile all related .java files.
 ### Run
-java Evaluator 'field_file' 'script_file'
+There are two ways to run the evaluator: 
+* Using class files: in the folder where all classes are located (for example, the /src folder), run 
+
+`java Evaluator 'field_file' 'script_file'`
+
+* Using the jar file: in the folder where the Evaluator.jar is located, run
+
+`java -jar Evaluator.jar field.txt script.txt`
+
+field_file is the name of the file that contains the field; script_file is the name of the file that contains the steps.
+
+### Examples of runs
+See the screenshots below for two ways of running the evaluator.
 
 
 ## Quick Summary
